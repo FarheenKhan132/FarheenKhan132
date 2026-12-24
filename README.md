@@ -57,33 +57,33 @@ Building practical applications, exploring new technologies, and turning ideas i
 
 ## 🚀 Featured Projects
 
-<div align="center">
+\<div align="center">
 
-<a href="https://github.com/FarheenKhan132/horizon-hope_disaster_relief">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=FarheenKhan132&repo=horizon-hope_disaster_relief&theme=tokyonight&hide_border=true" />
-</a>
+\<a href="[https://github.com/FarheenKhan132/horizon-hope_disaster_relief](https://github.com/FarheenKhan132/horizon-hope_disaster_relief)"> \<img src="[https://github-readme-stats.vercel.app/api/pin/?username=FarheenKhan132&repo=horizon-hope_disaster_relief&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/pin/?username=FarheenKhan132\&repo=horizon-hope_disaster_relief\&theme=tokyonight\&hide_border=true)" /> \</a>
 
-</div>
+\<a href="[https://github.com/FarheenKhan132/Medora-X-](https://github.com/FarheenKhan132/Medora-X-)"> \<img src="[https://github-readme-stats.vercel.app/api/pin/?username=FarheenKhan132&repo=Medora-X-&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/pin/?username=FarheenKhan132\&repo=Medora-X-\&theme=tokyonight\&hide_border=true)" /> \</a>
+
+\</div>
+
+---
 
 ### 🔐 ConsentVault
+
 **Consent-Based Secure Academic Document Sharing**
 
-A secure academic document-sharing system featuring consent-based access, time-bound permissions and revocation.
+A secure academic document-sharing platform featuring consent-based access, time-bound permissions and revocation.
 
 `Python` `Flask` `MySQL` `HTML` `CSS` `JavaScript`
 
 ### 🍦 Creameverse
+
 **Interactive Ice Cream Experience**
 
-A creative frontend project featuring flavour showcases, interactive storytelling and animated experiences.
+An interactive frontend experience featuring six flavour showcases, animated storytelling and engaging visual interactions.
 
 `HTML` `CSS` `JavaScript` `GSAP`
 
-### 🤝 Medora-X
 
-A customized medicine management system developed to support the inventory and day-to-day operations of a specific medical shop.
-
-[View Repository](https://github.com/FarheenKhan132/Medora-X-)
 
 ---
 
