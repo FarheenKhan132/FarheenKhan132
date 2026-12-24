@@ -33,9 +33,25 @@ Building practical applications, exploring new technologies, and turning ideas i
 
 <div align="center">
 
-[![My Skills](https://skillicons.dev/icons?i=python,java,c,html,css,js,flask,mysql,git,github,vscode&perline=6)](https://skillicons.dev)
+### Programming Languages
+
+<img src="https://skillicons.dev/icons?i=python,java,c" />
+
+### Frontend Development
+
+<img src="https://skillicons.dev/icons?i=html,css,js" />
+
+### Backend & Database
+
+<img src="https://skillicons.dev/icons?i=flask,mysql" />
+
+### Tools
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode" />
 
 </div>
+
+
 
 ---
 
