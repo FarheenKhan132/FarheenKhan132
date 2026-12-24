@@ -57,33 +57,33 @@ Building practical applications, exploring new technologies, and turning ideas i
 
 ## 🚀 Featured Projects
 
-### 1. HorizonHope – A Network of Hope in Times of Chaos
+<div align="center">
 
-A disaster relief coordination platform connecting victims, volunteers, donors and NGOs.
+<a href="https://github.com/FarheenKhan132/horizon-hope_disaster_relief">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=FarheenKhan132&repo=horizon-hope_disaster_relief&theme=tokyonight&hide_border=true" />
+</a>
 
-- Built using Python, Flask, MySQL, HTML, CSS and JavaScript.
-- Supports guest and registered help requests.
-- Includes an NGO/admin dashboard for relief coordination.
+</div>
 
-[![View Repository](https://img.shields.io/badge/View_Project-GitHub-black?style=flat&logo=github)](https://github.com/FarheenKhan132/horizon-hope_disaster_relief)
+### 🔐 ConsentVault
+**Consent-Based Secure Academic Document Sharing**
 
-### 2. ConsentVault – Secure Academic Document Sharing
+A secure academic document-sharing system featuring consent-based access, time-bound permissions and revocation.
 
-An MCA major project focused on consent-based academic document sharing with time-bound access and revocation.
+`Python` `Flask` `MySQL` `HTML` `CSS` `JavaScript`
 
-- Built using Flask, MySQL, HTML, CSS and JavaScript.
-- Focuses on controlled document access and consent management.
-- Includes access expiry, revocation and audit features.
+### 🍦 Creameverse
+**Interactive Ice Cream Experience**
 
-### 3. Creameverse – Interactive Ice Cream Experience
+A creative frontend project featuring flavour showcases, interactive storytelling and animated experiences.
 
-A creative web experience exploring interactive storytelling, flavour showcases and frontend animations.
+`HTML` `CSS` `JavaScript` `GSAP`
 
-### Other Repository
+### 🤝 Medora-X
+A collaborative repository originally created by a friend and maintained on my GitHub.
 
-**Medora-X** – A repository belonging to a friend, which I have explored and maintained on my GitHub. Original project authorship belongs to its creator.
+[View Repository](https://github.com/FarheenKhan132/Medora-X-)
 
-[![View Repository](https://img.shields.io/badge/Medora--X-Repository-black?style=flat&logo=github)](https://github.com/FarheenKhan132/Medora-X-)
 
 ---
 
