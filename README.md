@@ -91,11 +91,17 @@ A creative web experience exploring interactive storytelling, flavour showcases 
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=FarheenKhan132&show_icons=true&theme=tokyonight&hide_border=true" />
+<img src="https://github-profile-trophy.vercel.app/?username=FarheenKhan132&theme=tokyonight&no-frame=true&row=1&column=6" width="100%" alt="GitHub Trophies"/>
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=FarheenKhan132&layout=compact&theme=tokyonight&hide_border=true" />
+<br/>
 
-<img width="75%" src="https://streak-stats.demolab.com?user=FarheenKhan132&theme=tokyonight&hide_border=true" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=FarheenKhan132&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Stats"/>
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=FarheenKhan132&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
+
+<br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=FarheenKhan132&theme=tokyo-night&hide_border=true" width="100%" alt="Contribution Graph"/>
 
 </div>
 
