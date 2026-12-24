@@ -1,16 +1,99 @@
-## Hi there 👋
 
-<!--
-**FarheenKhan132/FarheenKhan132** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+<div align="center">
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+# Hi, I'm Farheen Khan 👋
+
+### MCA Student | Aspiring Software Developer | Exploring AI & Cybersecurity
+
+Building practical applications, exploring new technologies, and turning ideas into projects.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/farheen-khan-75a2002a0/)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github)](https://github.com/FarheenKhan132)
+
+</div>
+
+---
+
+## 👩‍💻 About Me
+
+- 🎓 MCA student at New Horizon College of Engineering, Bengaluru.
+- 💻 BCA graduate with a strong foundation in computer applications.
+- 🌱 Currently exploring Machine Learning and Cybersecurity.
+- 🔭 Interested in developing practical, user-focused software solutions.
+- 🎯 Working towards becoming a skilled software engineer.
+
+---
+
+## 🛠️ Tech Stack
+
+<div align="center">
+
+[![My Skills](https://skillicons.dev/icons?i=python,java,c,html,css,js,flask,mysql,git,github,vscode&perline=6)](https://skillicons.dev)
+
+</div>
+
+---
+
+## 🚀 Featured Projects
+
+### 1. HorizonHope – A Network of Hope in Times of Chaos
+
+A disaster relief coordination platform connecting victims, volunteers, donors and NGOs.
+
+- Built using Python, Flask, MySQL, HTML, CSS and JavaScript.
+- Supports guest and registered help requests.
+- Includes an NGO/admin dashboard for relief coordination.
+
+[![View Repository](https://img.shields.io/badge/View_Project-GitHub-black?style=flat&logo=github)](https://github.com/FarheenKhan132/horizon-hope_disaster_relief)
+
+### 2. ConsentVault – Secure Academic Document Sharing
+
+An MCA major project focused on consent-based academic document sharing with time-bound access and revocation.
+
+- Built using Flask, MySQL, HTML, CSS and JavaScript.
+- Focuses on controlled document access and consent management.
+- Includes access expiry, revocation and audit features.
+
+### 3. Creameverse – Interactive Ice Cream Experience
+
+A creative web experience exploring interactive storytelling, flavour showcases and frontend animations.
+
+### Other Repository
+
+**Medora-X** – A repository belonging to a friend, which I have explored and maintained on my GitHub. Original project authorship belongs to its creator.
+
+[![View Repository](https://img.shields.io/badge/Medora--X-Repository-black?style=flat&logo=github)](https://github.com/FarheenKhan132/Medora-X-)
+
+---
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=FarheenKhan132&show_icons=true&theme=tokyonight&hide_border=true" />
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=FarheenKhan132&layout=compact&theme=tokyonight&hide_border=true" />
+
+<img width="75%" src="https://streak-stats.demolab.com?user=FarheenKhan132&theme=tokyonight&hide_border=true" />
+
+</div>
+
+---
+
+## 🤝 Connect With Me
+
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Farheen_Khan-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/farheen-khan-75a2002a0/)
+
+[![GitHub](https://img.shields.io/badge/GitHub-FarheenKhan132-black?style=for-the-badge&logo=github)](https://github.com/FarheenKhan132)
+
+</div>
+
+<div align="center">
+
+*Thanks for visiting my profile! Let's learn, build and grow together. ✨*
+
+</div>
+
