@@ -28,27 +28,30 @@ Building practical applications, exploring new technologies, and turning ideas i
 - 🎯 Working towards becoming a skilled software engineer.
 
 ---
-
 ## 🛠️ Tech Stack
 
+### 💻 Programming Languages
+
 <div align="center">
-
-### Programming Languages
-
 <img src="https://skillicons.dev/icons?i=python,java,c" />
+</div>
 
-### Frontend Development
+### 🎨 Frontend Development
 
+<div align="center">
 <img src="https://skillicons.dev/icons?i=html,css,js" />
+</div>
 
-### Backend & Database
+### ⚙️ Backend & Database
 
+<div align="center">
 <img src="https://skillicons.dev/icons?i=flask,mysql" />
+</div>
 
-### Tools
+### 🧰 Tools
 
+<div align="center">
 <img src="https://skillicons.dev/icons?i=git,github,vscode" />
-
 </div>
 
 
