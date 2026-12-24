@@ -4,6 +4,10 @@
 
 # Hi, I'm Farheen Khan 👋
 
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=4779C4&center=true&vCenter=true&width=600&lines=MCA+Student;Aspiring+Software+Developer;Exploring+AI+%26+Cybersecurity;Building+Projects+That+Matter" alt="Typing SVG" />
+</div>
+
 ### MCA Student | Aspiring Software Developer | Exploring AI & Cybersecurity
 
 Building practical applications, exploring new technologies, and turning ideas into projects.
