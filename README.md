@@ -80,10 +80,10 @@ A creative frontend project featuring flavour showcases, interactive storytellin
 `HTML` `CSS` `JavaScript` `GSAP`
 
 ### 🤝 Medora-X
-A collaborative repository originally created by a friend and maintained on my GitHub.
+
+A customized medicine management system developed to support the inventory and day-to-day operations of a specific medical shop.
 
 [View Repository](https://github.com/FarheenKhan132/Medora-X-)
-
 
 ---
 
