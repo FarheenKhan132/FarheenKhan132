@@ -57,13 +57,13 @@ Building practical applications, exploring new technologies, and turning ideas i
 
 ## 🚀 Featured Projects
 
-\<div align="center">
+### 🌍 [HorizonHope](https://github.com/FarheenKhan132/horizon-hope_disaster_relief)
 
-\<a href="[https://github.com/FarheenKhan132/horizon-hope_disaster_relief](https://github.com/FarheenKhan132/horizon-hope_disaster_relief)"> \<img src="[https://github-readme-stats.vercel.app/api/pin/?username=FarheenKhan132&repo=horizon-hope_disaster_relief&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/pin/?username=FarheenKhan132\&repo=horizon-hope_disaster_relief\&theme=tokyonight\&hide_border=true)" /> \</a>
+**A Network of Hope in Times of Chaos**
 
-\<a href="[https://github.com/FarheenKhan132/Medora-X-](https://github.com/FarheenKhan132/Medora-X-)"> \<img src="[https://github-readme-stats.vercel.app/api/pin/?username=FarheenKhan132&repo=Medora-X-&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/pin/?username=FarheenKhan132\&repo=Medora-X-\&theme=tokyonight\&hide_border=true)" /> \</a>
+A disaster relief coordination platform connecting victims, volunteers, donors and NGOs.
 
-\</div>
+`Python` `Flask` `MySQL` `HTML` `CSS` `JavaScript`
 
 ---
 
@@ -75,6 +75,8 @@ A secure academic document-sharing platform featuring consent-based access, time
 
 `Python` `Flask` `MySQL` `HTML` `CSS` `JavaScript`
 
+---
+
 ### 🍦 Creameverse
 
 **Interactive Ice Cream Experience**
@@ -83,7 +85,15 @@ An interactive frontend experience featuring six flavour showcases, animated sto
 
 `HTML` `CSS` `JavaScript` `GSAP`
 
+---
 
+### 💊 [Medora-X](https://github.com/FarheenKhan132/Medora-X-)
+
+**Medicine Management System**
+
+A customized medicine management system designed to support inventory management and day-to-day operations of a medical shop.
+
+`HTML` `CSS` `JavaScript`
 
 ---
 
