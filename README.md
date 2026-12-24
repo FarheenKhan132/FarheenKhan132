@@ -123,3 +123,23 @@ A collaborative repository originally created by a friend and maintained on my G
 
 </div>
 
+---
+
+## 👀 Profile Visitors
+
+<div align="center">
+
+<img src="https://komarev.com/ghpvc/?username=FarheenKhan132&label=Profile%20Views&color=4779C4&style=for-the-badge" alt="Profile Views"/>
+
+</div>
+
+---
+
+<div align="center">
+
+### ✨ Keep Learning. Keep Building. Keep Growing.
+
+*Thank you for visiting my GitHub profile!*
+
+</div>
+
