@@ -1,5 +1,3 @@
-
-```html
 <div align="center">
 
 # Hi, I'm Farheen Khan 👋
@@ -194,4 +192,4 @@ A customized medicine management system designed to support inventory management
 *Thank you for visiting my GitHub profile!*
 
 </div>
-```
+
